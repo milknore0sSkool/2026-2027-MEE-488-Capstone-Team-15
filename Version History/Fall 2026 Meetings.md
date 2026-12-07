@@ -1,4 +1,4 @@
-Pasted from notepad on laptop, Chatgpt assisted on making an .md file with the tables <br>
+Meeting notes pasted from notepad on laptop, Chatgpt assisted on making an .md file with the tables <br>
 
 
 9/13/26 Zoom Meeting (30 min)
