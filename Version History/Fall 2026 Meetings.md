@@ -68,7 +68,7 @@ Next Steps:
 • Prepare basic acoustic and thermal feasibility work
 
 Week 8
-10/6/26 Noopy Meeting (about 25 min, confirm)
+10/6/26 Noopy Meeting (30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Reviewed progress since the September 29 meeting
@@ -82,7 +82,7 @@ Next Steps:
 • Complete supporting material and engineering analysis
 • Determine what data needs to be collected for the proof of concept assignment
 
-10/8/26 Team Meeting (about 60 min, confirm)
+10/8/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Discussed the material and engineering analysis needed for the Proof of Concept Modeling and Experiments assignment
@@ -98,11 +98,11 @@ Next Steps:
 • Prepare the tire, leak setup, and acoustic sensor for testing
 • Begin organizing the proof of concept report
 
-10/9/26 Team Meeting (about 45 min, confirm)
+10/9/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
-• Continued work on the Proof of Concept Modeling and Experiments assignment
-• Reviewed calculations, figures, and the test plan for consistency
+• Continued both the material analysis and the Proof of Concept Modeling and Experiments assignment
+• Reviewed calculations, material assumptions, figures, and the test plan for consistency
 • Discussed how experimental results would be compared with analytical expectations
 • Organized assignment sections and remaining work
 Next Steps:
@@ -113,7 +113,7 @@ Next Steps:
 Week 9
 10/13/26 No Noopy Meeting
 
-10/15/26 Team Meeting and Ultrasonic Testing (about 60 to 90 min, confirm)
+10/15/26 Team Meeting, Lab Session, and Ultrasonic Testing (5 hr)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Conducted proof of concept acoustic testing on controlled tire leaks
@@ -122,12 +122,14 @@ Contents:
 • Tested multiple microphone angles relative to the leak location
 • Evaluated how background shop noise affected the ability to distinguish a leak signal
 • Recorded measurements and observations for the Proof of Concept Modeling and Experiments assignment
+• Had an informal customer check in during the lab session about general progress and testing
+• Feedback was positive but did not introduce new requirements or design changes
 Next Steps:
 • Organize and graph the test data
 • Compare results from different angles and distances
 • Complete the proof of concept assignment and summarize feasibility
 
-10/18/26 Team Meeting (about 60 min, confirm)
+10/18/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Reviewed ultrasonic test results and figures
@@ -142,7 +144,7 @@ Next Steps:
 • Start identifying major subsystems and interfaces
 
 Week 10
-10/20/26 Noopy Meeting (about 25 min, confirm)
+10/20/26 Noopy Meeting (30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Reviewed proof of concept progress and acoustic testing results
@@ -155,7 +157,7 @@ Next Steps:
 • Begin the Design FMEA
 • Start initial CAD layout concepts for the full system
 
-10/22/26 Team Meeting (about 60 min, confirm)
+10/22/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Drafted the functional flow of the system from tire setup through leak detection and user notification
@@ -168,7 +170,7 @@ Next Steps:
 • Add severity, occurrence, and detection ratings to the FMEA
 • Finish the Week 10 assignment
 
-10/25/26 Team Meeting (about 60 min, confirm)
+10/25/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Completed the final review of system architecture and CAD kickoff material
@@ -183,7 +185,7 @@ Next Steps:
 • Identify realistic motors, microphones, enclosure materials, and drive components
 
 Week 11
-10/27/26 Noopy Meeting (about 25 min, confirm)
+10/27/26 Noopy Meeting (30 min)
 Attended: Conner, Alex S, Omar, Jackson, Stanley
 Absent: Alex O
 Contents:
@@ -197,7 +199,7 @@ Next Steps:
 • Compare options using trade studies
 • Build or update the bill of materials and estimated budget
 
-10/29/26 Team Meeting and Assignment Work (about 90 min, confirm)
+10/29/26 Team Meeting and Assignment Work (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Compared candidate ultrasonic microphones based on ultrasonic frequency range, signal type, size, and cost
@@ -213,7 +215,7 @@ Next Steps:
 • Plan the next prototype and combined subsystem tests
 
 Week 12
-11/3/26 Noopy Meeting (about 25 min, confirm)
+11/3/26 Noopy Meeting (30 min)
 Attended: Alex S, Alex O, Omar, Jackson, Stanley
 Absent: Conner
 Contents:
@@ -227,7 +229,7 @@ Next Steps:
 • Assemble the mechanical support roller system and motor drive
 • Create a schedule for fabrication and testing
 
-11/5/26 Team Meeting (about 60 min, confirm)
+11/5/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Finalized the parts and materials to be used for the prototype
@@ -240,7 +242,7 @@ Next Steps:
 • Prepare wiring for the DC motor and speed controller
 • Schedule lab build sessions for Week 13
 
-11/8/26 Team Meeting (about 45 min, confirm)
+11/8/26 Team Meeting (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Planned the prototyping schedule for the following week
@@ -256,7 +258,7 @@ Next Steps:
 Week 13
 11/10/26 No Noopy Meeting
 
-11/12/26 Team Meeting and Prototype Assembly (about 2 hr, confirm)
+11/12/26 Team Meeting and Prototype Assembly (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Began assembling the physical prototype for Low Fidelity Integrated Prototype and Early Validation
@@ -269,7 +271,7 @@ Next Steps:
 • Finish motor wiring and drive alignment
 • Prepare the prototype for loaded tire testing
 
-11/14/26 Team Meeting and Lab Day (about 2 to 3 hr, confirm)
+11/14/26 Team Meeting and Lab Day (5 hr)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Continued prototype assembly and mechanical adjustments
@@ -277,12 +279,14 @@ Contents:
 • Wired the DC motor, speed controller, and power supply
 • Performed initial low speed checks before full tire testing
 • Adjusted the setup based on fitment, alignment, and slipping observations
+• Had an informal customer check in during the lab session about prototype progress
+• Discussion was general and did not introduce new requirements or design changes
 Next Steps:
 • Perform loaded tire testing
 • Run the motor at different speeds and directions
 • Record structural deformation, slipping, and motor limitations
 
-11/15/26 Team Meeting, Lab Day, and Assignment Work (about 2 hr, confirm)
+11/15/26 Team Meeting, Lab Day, and Assignment Work (5 hr)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Tested prototype strength by rolling and loading a tire onto the roller system
@@ -291,6 +295,8 @@ Contents:
 • Observed slipping in the motor pulley system and insufficient drive performance under load
 • Documented prototype results, photos, and failure observations for Low Fidelity Integrated Prototype and Early Validation
 • Discussed redesign needs including stronger mounts, a better drive pulley system, and a more capable motor
+• Had an informal customer check in during the lab session about how testing was progressing
+• Discussion was general and did not introduce new requirements or design changes
 Next Steps:
 • Submit the prototype and validation assignment by November 15
 • Complete the individual peer evaluation for Weeks 12 and 13
@@ -298,7 +304,7 @@ Next Steps:
 • Reconsider the tire support and rotation method based on testing results
 
 Week 14
-11/16/26 Team Meeting and Discussion with Engineers (about 60 min, confirm)
+11/16/26 Team Meeting and Discussion with Engineers (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Met with or discussed the design with Discount Tire engineers Frank Nutt and Brandon Messer
@@ -318,7 +324,7 @@ Next Steps:
 • Update the Design FMEA
 • Determine how the spindle and motor drive system will be integrated
 
-11/17/26 Noopy Meeting (about 25 min, confirm)
+11/17/26 Noopy Meeting (30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Reviewed customer and engineer feedback and the proposed design changes
@@ -332,7 +338,7 @@ Next Steps:
 • Revise FMEA and CAD
 • Complete the Week 14 assignment
 
-11/22/26 Team Meeting and Assignment Work (about 90 min, confirm)
+11/22/26 Team Meeting and Assignment Work (1 hr 30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Finalized the design changes resulting from customer feedback
@@ -348,15 +354,15 @@ Next Steps:
 • Update the final bill of materials, calculations, CAD, testing results, and next semester plan
 
 Week 15
-No Formal Meetings Recorded
+No Meetings
 Contents:
-• No team or Noopy meetings were recorded for this week
-• Work may have continued independently on final design documentation and presentation material
+• No team meetings, Noopy meetings, or informal meetings were held during this week
+• Team members continued independent work on final design documentation and presentation preparation
 Next Steps:
-• Confirm with the team whether any informal work session should be added
+• Prepare for the final Preliminary Design Review presentation during Week 16
 
 Week 16
-12/1/26 Noopy Meeting (about 25 min, confirm)
+12/1/26 Noopy Meeting (30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Reviewed progress toward the final Preliminary Design Review presentation
@@ -368,7 +374,7 @@ Next Steps:
 • Verify consistency between CAD, block diagrams, bill of materials, FMEA, and design changes
 • Prepare speaker assignments and practice presentation flow
 
-12/3/26 Team Meeting and Presentation Work (about 90 min, confirm)
+12/3/26 Team Meeting and Presentation Work (2 hr)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Began assembling and finalizing the Preliminary Design Review presentation
@@ -381,14 +387,15 @@ Next Steps:
 • Perform a final presentation review
 • Record the presentation on Zoom
 
-12/6/26 Team Meeting, Final Presentation, and Recording (about 2 hr, confirm)
+12/6/26 Team Meeting, Final Presentation, and Recording (2 hr)
 Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
 Contents:
 • Completed final edits to the Preliminary Design Review presentation
 • Reviewed the full presentation for technical consistency and timing
 • Finalized speaker order and talking points
 • Recorded the presentation on Zoom
-• Completed final checks on the presentation and supporting material before submission
+• Completed final checks on the presentation and supporting material
+• Finalized and recorded the presentation that night
 Next Steps:
 • Submit the final Preliminary Design Review presentation and recording
 • Complete the final peer evaluation
@@ -396,41 +403,32 @@ Next Steps:
 
 Running Action Items
 <table>
-<tr><th>Date</th><th>Task Description</th><th>Responsible Person</th><th>Estimated Hours</th><th>Due Date</th><th>Status</th></tr>
-<tr><td>9/29</td><td>Plan proof of concept acoustic and thermal feasibility tests</td><td>Team</td><td>Confirm</td><td>Weeks 8 and 9</td><td>Completed</td></tr>
-<tr><td>10/8</td><td>Prepare acoustic test setup and supporting calculations</td><td>Team</td><td>Confirm</td><td>October 18</td><td>Completed</td></tr>
-<tr><td>10/15</td><td>Perform ultrasonic leak condition, distance, angle, and noise testing</td><td>Team</td><td>Confirm</td><td>October 18</td><td>Completed</td></tr>
-<tr><td>10/18</td><td>Complete Proof of Concept Modeling and Experiments</td><td>Team</td><td>Confirm</td><td>October 18</td><td>Completed</td></tr>
-<tr><td>10/22</td><td>Build system architecture, block diagrams, initial FMEA, and CAD</td><td>Team</td><td>Confirm</td><td>October 25</td><td>Completed</td></tr>
-<tr><td>10/29</td><td>Complete component trade studies, selections, and budget</td><td>Team</td><td>Confirm</td><td>November 1</td><td>Completed</td></tr>
-<tr><td>11/5</td><td>Finalize prototype parts and build plan</td><td>Team</td><td>Confirm</td><td>November 15</td><td>Completed</td></tr>
-<tr><td>11/12 to 11/15</td><td>Assemble and test roller and motor prototype</td><td>Team</td><td>Confirm</td><td>November 15</td><td>Completed</td></tr>
-<tr><td>11/16</td><td>Gather customer and engineer feedback</td><td>Team</td><td>Confirm</td><td>November 22</td><td>Completed</td></tr>
-<tr><td>11/22</td><td>Update design, CAD, and FMEA based on feedback</td><td>Team</td><td>Confirm</td><td>November 22</td><td>Completed</td></tr>
-<tr><td>12/3</td><td>Assemble and revise final presentation</td><td>Team</td><td>Confirm</td><td>December 6</td><td>Completed</td></tr>
-<tr><td>12/6</td><td>Record and finalize the Preliminary Design Review presentation</td><td>Team</td><td>Confirm</td><td>December 6</td><td>Completed</td></tr>
-<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>Team</td><td>Confirm</td><td>Spring semester</td><td>Not Started</td></tr>
+<tr><th>Date</th><th>Task Description</th><th>Estimated Hours</th><th>Due Date</th><th>Status</th></tr>
+<tr><td>9/29</td><td>Plan proof of concept acoustic and thermal feasibility tests</td><td>3</td><td>Weeks 8 and 9</td><td>Completed</td></tr>
+<tr><td>10/8</td><td>Prepare acoustic test setup and supporting calculations</td><td>4</td><td>October 18</td><td>Completed</td></tr>
+<tr><td>10/15</td><td>Perform ultrasonic leak condition, distance, angle, and noise testing</td><td>5</td><td>October 18</td><td>Completed</td></tr>
+<tr><td>10/18</td><td>Complete Proof of Concept Modeling and Experiments</td><td>3</td><td>October 18</td><td>Completed</td></tr>
+<tr><td>10/22</td><td>Build system architecture, block diagrams, initial FMEA, and CAD</td><td>4</td><td>October 25</td><td>Completed</td></tr>
+<tr><td>10/29</td><td>Complete component trade studies, selections, and budget</td><td>4</td><td>November 1</td><td>Completed</td></tr>
+<tr><td>11/5</td><td>Finalize prototype parts and build plan</td><td>3</td><td>November 15</td><td>Completed</td></tr>
+<tr><td>11/12 to 11/15</td><td>Assemble and test roller and motor prototype</td><td>11.5</td><td>November 15</td><td>Completed</td></tr>
+<tr><td>11/16</td><td>Gather customer and engineer feedback</td><td>1.5</td><td>November 22</td><td>Completed</td></tr>
+<tr><td>11/22</td><td>Update design, CAD, and FMEA based on feedback</td><td>4</td><td>November 22</td><td>Completed</td></tr>
+<tr><td>12/3</td><td>Assemble and revise final presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
+<tr><td>12/6</td><td>Record and finalize the Preliminary Design Review presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
+<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>6</td><td>Spring semester</td><td>Not Started</td></tr>
 </table>
 
 Weekly Work Log Summary
 <table>
 <tr><th>Week</th><th>Main Work Completed</th><th>Individual Hours</th></tr>
-<tr><td>8</td><td>Proof of concept planning, material and engineering analysis, acoustic test planning</td><td>Confirm with team</td></tr>
-<tr><td>9</td><td>Ultrasonic proof of concept testing, leak condition testing, distance, angle, noise, and report completion</td><td>Confirm with team</td></tr>
-<tr><td>10</td><td>Functional and component architecture, Design FMEA, and CAD kickoff</td><td>Confirm with team</td></tr>
-<tr><td>11</td><td>Detailed component research, trade studies, bill of materials, and budgeting</td><td>Confirm with team</td></tr>
-<tr><td>12</td><td>Finalized prototype parts and fabrication and testing plan</td><td>Confirm with team</td></tr>
-<tr><td>13</td><td>Prototype assembly, motor and roller testing, failure observations, and assignment completion</td><td>Confirm with team</td></tr>
-<tr><td>14</td><td>Customer feedback, design revisions, updated CAD, and FMEA</td><td>Confirm with team</td></tr>
-<tr><td>15</td><td>Independent final design documentation and presentation work with no formal meetings recorded</td><td>Confirm with team</td></tr>
-<tr><td>16</td><td>Presentation development, review, speaker notes, Zoom recording, and final submission preparation</td><td>Confirm with team</td></tr>
+<tr><td>8</td><td>Proof of concept planning, material and engineering analysis, acoustic test planning</td><td>9.5</td></tr>
+<tr><td>9</td><td>Ultrasonic proof of concept testing, lab work, leak condition testing, distance, angle, noise, and report completion</td><td>14.5</td></tr>
+<tr><td>10</td><td>Functional and component architecture, Design FMEA, and CAD kickoff</td><td>9.5</td></tr>
+<tr><td>11</td><td>Detailed component research, trade studies, bill of materials, and budgeting</td><td>9.5</td></tr>
+<tr><td>12</td><td>Finalized prototype parts and fabrication and testing plan</td><td>9.5</td></tr>
+<tr><td>13</td><td>Prototype assembly, two lab days, motor and roller testing, failure observations, and assignment completion</td><td>19.5</td></tr>
+<tr><td>14</td><td>Customer feedback, design revisions, updated CAD, and FMEA</td><td>9.5</td></tr>
+<tr><td>15</td><td>Independent final design documentation and presentation preparation with no meetings</td><td>9.5</td></tr>
+<tr><td>16</td><td>Presentation development, review, speaker notes, Zoom recording, and final submission preparation</td><td>14.5</td></tr>
 </table>
-
-Items to Confirm With Team Before Final Notebook Submission
-• Exact duration of each meeting marked confirm
-• Whether there were any informal meetings during Week 15
-• Individual task ownership for the running action items
-• Individual weekly hours for the work log requirement
-• Whether the October 9 meeting focused specifically on the material analysis, proof of concept report, or both
-• Whether the December 6 presentation was submitted the same night or only recorded and finalized
-• Any additional customer or engineer conversations not captured in the listed dates
