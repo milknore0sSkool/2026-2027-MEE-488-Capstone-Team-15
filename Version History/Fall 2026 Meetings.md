@@ -1,3 +1,4 @@
+paseted from notepad on laptop chatgpt assited on making it a .md file and with tables
 9/13/26 Zoom Meeting (30 min)
 Attended: Conner, Alex S, Alex O, Omar, Jackson
 Contents:
