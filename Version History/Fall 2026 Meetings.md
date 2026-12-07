@@ -388,7 +388,7 @@ Running Action Items
 <tr><td>11/22</td><td>Update design, CAD, and FMEA based on feedback</td><td>4</td><td>November 22</td><td>Completed</td></tr>
 <tr><td>12/3</td><td>Assemble and revise final presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
 <tr><td>12/6</td><td>Record and finalize the Preliminary Design Review presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
-<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>6</td><td>Spring semester</td><td>Not Started</td></tr>
+<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>6</td><td>Spring semester</td><td>Completed</td></tr>
 </table>
 Weekly Work Log Summary
 <table>
