@@ -1,407 +1,378 @@
-paseted from notepad on laptop chatgpt assited on making it a .md file and with tables
+paseted from notepad on laptop chatgpt assited on making it a .md file and with tables <br>
+
+
 9/13/26 Zoom Meeting (30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson
-Contents:
-• Discussed Candidate Concepts
-• Decided to move forward with Waterless Leak Detection
-• Looked over the Problem Definition assignment
-• Adjusted as needed
-• Shared ideas on possible approaches for waterless tire leak detection
-Next Steps:
-• Meet with Noopy to discuss the top three ideas for leak detection
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson<br>
+Contents:<br>
+• Discussed Candidate Concepts<br>
+• Decided to move forward with Waterless Leak Detection<br>
+• Looked over the Problem Definition assignment<br>
+• Adjusted as needed<br>
+• Shared ideas on possible approaches for waterless tire leak detection<br>
+Next Steps:<br>
+• Meet with Noopy to discuss the top three ideas for leak detection<br>
 9/15/26 Noopy Meeting (45 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Noopy determined that the roller idea, squishy squishy, was not a valid standalone solution because it was supplementary
-• Stanley proposed a handheld ultrasonic detector as the third idea
-• Discussed the other two proposals
-• Thermal with laser, where the laser creates a 3D model of the tire and identifies a possible defect along with leak detection
-• TALON, using acoustic detection with laser pinpointing
-Next Steps:
-• Adjust the concepts document to reflect Stanley's third idea and resubmit
-• Break the team into smaller groups with one or two people per idea
-• Complete back of envelope calculations for each idea
-• Complete the decision matrix
-• Continue work on the concept selection assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Noopy determined that the roller idea, squishy squishy, was not a valid standalone solution because it was supplementary<br>
+• Stanley proposed a handheld ultrasonic detector as the third idea<br>
+• Discussed the other two proposals<br>
+• Thermal with laser, where the laser creates a 3D model of the tire and identifies a possible defect along with leak detection<br>
+• TALON, using acoustic detection with laser pinpointing<br>
+Next Steps:<br>
+• Adjust the concepts document to reflect Stanley's third idea and resubmit<br>
+• Break the team into smaller groups with one or two people per idea<br>
+• Complete back of envelope calculations for each idea<br>
+• Complete the decision matrix<br>
+• Continue work on the concept selection assignment<br>
 9/17/26 In Person Meeting at Postino's (60 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Discussed beer and appetizers
-• Team bonding time
-Next Steps:
-• Finalize back of envelope calculations
-• Review the concept selection document
-• Submit the assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Discussed beer and appetizers<br>
+• Team bonding time<br>
+Next Steps:<br>
+• Finalize back of envelope calculations<br>
+• Review the concept selection document<br>
+• Submit the assignment<br>
 9/22/26 Noopy Meeting (45 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Noopy determined that the handheld detector was already an existing product and did not qualify as an innovative capstone project by itself
-• Discussed that an ultrasonic microphone could still be useful if automation or more detailed sound tracking were added
-Next Steps:
-• Conner to speak with his manager about whether an off the shelf concept could sufficiently replace the dunk tank
-• Email Noopy with the findings and confirm the new direction for the capstone project
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Noopy determined that the handheld detector was already an existing product and did not qualify as an innovative capstone project by itself<br>
+• Discussed that an ultrasonic microphone could still be useful if automation or more detailed sound tracking were added<br>
+Next Steps:<br>
+• Conner to speak with his manager about whether an off the shelf concept could sufficiently replace the dunk tank<br>
+• Email Noopy with the findings and confirm the new direction for the capstone project<br>
 9/24/26 In Person Meeting at Hayden (80 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson
-Contents:
-• Meeting details were not recorded at the time
-Next Steps:
-• Confirm any additional details with the team if needed
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson<br>
+Contents:<br>
+• Meeting details were not recorded at the time<br>
+Next Steps:<br>
+• Confirm any additional details with the team if needed<br>
 9/29/26 Noopy Meeting (25 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Discussed presenting the customer groups in a clearer bullet format
-• Discussed adding photos and numerical comparisons for benchmarking
-• Discussed adding variable definitions and sources for the thermal feasibility calculations
-• Discussed expectations for the upcoming proof of concept work
-• Test a physical device or setup to demonstrate that waterless leak detection is possible
-• Try basic thermal detection
-• Use sound to listen for a small tire leak
-• Support feasibility with calculations, physical testing, or both
-• Measure the sound generated by a leak if possible
-• Determine whether sensor angle and distance affect the measurement
-Next Steps:
-• Plan proof of concept testing
-• Prepare basic acoustic and thermal feasibility work
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Discussed presenting the customer groups in a clearer bullet format<br>
+• Discussed adding photos and numerical comparisons for benchmarking<br>
+• Discussed adding variable definitions and sources for the thermal feasibility calculations<br>
+• Discussed expectations for the upcoming proof of concept work<br>
+• Test a physical device or setup to demonstrate that waterless leak detection is possible<br>
+• Try basic thermal detection<br>
+• Use sound to listen for a small tire leak<br>
+• Support feasibility with calculations, physical testing, or both<br>
+• Measure the sound generated by a leak if possible<br>
+• Determine whether sensor angle and distance affect the measurement<br>
+Next Steps:<br>
+• Plan proof of concept testing<br>
+• Prepare basic acoustic and thermal feasibility work<br>
 Week 8
 10/6/26 Noopy Meeting (30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Reviewed progress since the September 29 meeting
-• Discussed the upcoming Proof of Concept Modeling and Experiments assignment
-• Discussed using previous engineering coursework and calculations to support the feasibility of the design
-• Agreed that the acoustic concept needed a simple physical test in addition to calculations
-• Discussed possible test variables including leak condition, microphone distance, microphone angle, and background noise
-• Continued considering thermal detection as a secondary concept while focusing more heavily on acoustic detection
-Next Steps:
-• Develop a basic ultrasonic acoustic leak test setup
-• Complete supporting material and engineering analysis
-• Determine what data needs to be collected for the proof of concept assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Reviewed progress since the September 29 meeting<br>
+• Discussed the upcoming Proof of Concept Modeling and Experiments assignment<br>
+• Discussed using previous engineering coursework and calculations to support the feasibility of the design<br>
+• Agreed that the acoustic concept needed a simple physical test in addition to calculations<br>
+• Discussed possible test variables including leak condition, microphone distance, microphone angle, and background noise<br>
+• Continued considering thermal detection as a secondary concept while focusing more heavily on acoustic detection<br>
+Next Steps:<br>
+• Develop a basic ultrasonic acoustic leak test setup<br>
+• Complete supporting material and engineering analysis<br>
+• Determine what data needs to be collected for the proof of concept assignment<br>
 10/8/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Discussed the material and engineering analysis needed for the Proof of Concept Modeling and Experiments assignment
-• Reviewed assumptions and calculations that could support the acoustic leak detection concept
-• Planned the physical acoustic test and identified variables to change during testing
-• Leak condition
-• Sensor distance
-• Sensor angle
-• Background shop noise
-• Discussed how test results would be documented for the assignment
-Next Steps:
-• Finish calculations and material analysis
-• Prepare the tire, leak setup, and acoustic sensor for testing
-• Begin organizing the proof of concept report
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Discussed the material and engineering analysis needed for the Proof of Concept Modeling and Experiments assignment<br>
+• Reviewed assumptions and calculations that could support the acoustic leak detection concept<br>
+• Planned the physical acoustic test and identified variables to change during testing<br>
+• Leak condition<br>
+• Sensor distance<br>
+• Sensor angle<br>
+• Background shop noise<br>
+• Discussed how test results would be documented for the assignment<br>
+Next Steps:<br>
+• Finish calculations and material analysis<br>
+• Prepare the tire, leak setup, and acoustic sensor for testing<br>
+• Begin organizing the proof of concept report<br>
 10/9/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Continued both the material analysis and the Proof of Concept Modeling and Experiments assignment
-• Reviewed calculations, material assumptions, figures, and the test plan for consistency
-• Discussed how experimental results would be compared with analytical expectations
-• Organized assignment sections and remaining work
-Next Steps:
-• Perform ultrasonic acoustic testing during Week 9
-• Add results and discussion to the assignment
-• Continue toward the October 18 submission
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Continued both the material analysis and the Proof of Concept Modeling and Experiments assignment<br>
+• Reviewed calculations, material assumptions, figures, and the test plan for consistency<br>
+• Discussed how experimental results would be compared with analytical expectations<br>
+• Organized assignment sections and remaining work<br>
+Next Steps:<br>
+• Perform ultrasonic acoustic testing during Week 9<br>
+• Add results and discussion to the assignment<br>
+• Continue toward the October 18 submission<br>
 Week 9
 10/13/26 No Noopy Meeting
-
 10/15/26 Team Meeting, Lab Session, and Ultrasonic Testing (5 hr)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Conducted proof of concept acoustic testing on controlled tire leaks
-• Compared the acoustic response for leak and no leak conditions
-• Tested the effect of microphone distance on measured signal strength
-• Tested multiple microphone angles relative to the leak location
-• Evaluated how background shop noise affected the ability to distinguish a leak signal
-• Recorded measurements and observations for the Proof of Concept Modeling and Experiments assignment
-• Had an informal customer check in during the lab session about general progress and testing
-• Feedback was positive but did not introduce new requirements or design changes
-Next Steps:
-• Organize and graph the test data
-• Compare results from different angles and distances
-• Complete the proof of concept assignment and summarize feasibility
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Conducted proof of concept acoustic testing on controlled tire leaks<br>
+• Compared the acoustic response for leak and no leak conditions<br>
+• Tested the effect of microphone distance on measured signal strength<br>
+• Tested multiple microphone angles relative to the leak location<br>
+• Evaluated how background shop noise affected the ability to distinguish a leak signal<br>
+• Recorded measurements and observations for the Proof of Concept Modeling and Experiments assignment<br>
+• Had an informal customer check in during the lab session about general progress and testing<br>
+• Feedback was positive but did not introduce new requirements or design changes<br>
+Next Steps:<br>
+• Organize and graph the test data<br>
+• Compare results from different angles and distances<br>
+• Complete the proof of concept assignment and summarize feasibility<br>
 10/18/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Reviewed ultrasonic test results and figures
-• Discussed trends from the leak condition, distance, angle, and leak location tests
-• Connected experimental results to the acoustic engineering calculations
-• Finished writing and reviewing the Proof of Concept Modeling and Experiments assignment
-• Agreed that acoustic ultrasonic detection showed enough feasibility to continue development
-Next Steps:
-• Submit the proof of concept assignment by October 18
-• Complete the individual peer evaluation for Weeks 8 and 9
-• Begin system architecture and CAD work for Week 10
-• Start identifying major subsystems and interfaces
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Reviewed ultrasonic test results and figures<br>
+• Discussed trends from the leak condition, distance, angle, and leak location tests<br>
+• Connected experimental results to the acoustic engineering calculations<br>
+• Finished writing and reviewing the Proof of Concept Modeling and Experiments assignment<br>
+• Agreed that acoustic ultrasonic detection showed enough feasibility to continue development<br>
+Next Steps:<br>
+• Submit the proof of concept assignment by October 18<br>
+• Complete the individual peer evaluation for Weeks 8 and 9<br>
+• Begin system architecture and CAD work for Week 10<br>
+• Start identifying major subsystems and interfaces<br>
 Week 10
 10/20/26 Noopy Meeting (30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Reviewed proof of concept progress and acoustic testing results
-• Discussed moving from concept feasibility into a defined system architecture
-• Reviewed expectations for the System Architecture, Design FMEA, and CAD Kickoff assignment
-• Discussed identifying interfaces between tire rotation, acoustic sensing, processing, and user output
-• Discussed beginning a Design FMEA to identify major technical and safety risks
-Next Steps:
-• Create functional and component block diagrams
-• Begin the Design FMEA
-• Start initial CAD layout concepts for the full system
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Reviewed proof of concept progress and acoustic testing results<br>
+• Discussed moving from concept feasibility into a defined system architecture<br>
+• Reviewed expectations for the System Architecture, Design FMEA, and CAD Kickoff assignment<br>
+• Discussed identifying interfaces between tire rotation, acoustic sensing, processing, and user output<br>
+• Discussed beginning a Design FMEA to identify major technical and safety risks<br>
+Next Steps:<br>
+• Create functional and component block diagrams<br>
+• Begin the Design FMEA<br>
+• Start initial CAD layout concepts for the full system<br>
 10/22/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Drafted the functional flow of the system from tire setup through leak detection and user notification
-• Identified major system components and electrical, data, and mechanical interfaces
-• Discussed likely failure modes for acoustic detection, sensor coverage, tire rotation, and operator safety
-• Began translating the concept into an initial CAD arrangement
-• Discussed how the tire, sensors, motor drive system, and electronics would fit within the overall enclosure
-Next Steps:
-• Refine block diagrams and CAD
-• Add severity, occurrence, and detection ratings to the FMEA
-• Finish the Week 10 assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Drafted the functional flow of the system from tire setup through leak detection and user notification<br>
+• Identified major system components and electrical, data, and mechanical interfaces<br>
+• Discussed likely failure modes for acoustic detection, sensor coverage, tire rotation, and operator safety<br>
+• Began translating the concept into an initial CAD arrangement<br>
+• Discussed how the tire, sensors, motor drive system, and electronics would fit within the overall enclosure<br>
+Next Steps:<br>
+• Refine block diagrams and CAD<br>
+• Add severity, occurrence, and detection ratings to the FMEA<br>
+• Finish the Week 10 assignment<br>
 10/25/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Completed the final review of system architecture and CAD kickoff material
-• Reviewed the component and functional block diagrams for consistency
-• Completed the initial Design FMEA and mitigation ideas
-• Reviewed assignment formatting and combined team sections
-• Prepared the System Architecture, Design FMEA, and CAD Kickoff assignment for submission
-Next Steps:
-• Submit the Week 10 assignment by October 25
-• Complete the individual peer evaluation for Week 10
-• Begin detailed component selection and trade studies
-• Identify realistic motors, microphones, enclosure materials, and drive components
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Completed the final review of system architecture and CAD kickoff material<br>
+• Reviewed the component and functional block diagrams for consistency<br>
+• Completed the initial Design FMEA and mitigation ideas<br>
+• Reviewed assignment formatting and combined team sections<br>
+• Prepared the System Architecture, Design FMEA, and CAD Kickoff assignment for submission<br>
+Next Steps:<br>
+• Submit the Week 10 assignment by October 25<br>
+• Complete the individual peer evaluation for Week 10<br>
+• Begin detailed component selection and trade studies<br>
+• Identify realistic motors, microphones, enclosure materials, and drive components<br>
 Week 11
 10/27/26 Noopy Meeting (30 min)
-Attended: Conner, Alex S, Omar, Jackson, Stanley
+Attended: Conner, Alex S, Omar, Jackson, Stanley<br>
 Absent: Alex O
-Contents:
-• Reviewed the system architecture and early CAD direction
-• Discussed moving from conceptual components to realistic purchasable parts
-• Reviewed expectations for Detailed Component Selection, Trade Studies, and Budgeting
-• Discussed key selection criteria for ultrasonic microphones, the DC motor drive system, enclosure materials, and supporting electronics
-• Discussed using calculations and trade studies to justify component choices rather than selecting parts only by cost
-Next Steps:
-• Research candidate components and specifications
-• Compare options using trade studies
-• Build or update the bill of materials and estimated budget
-
+Contents:<br>
+• Reviewed the system architecture and early CAD direction<br>
+• Discussed moving from conceptual components to realistic purchasable parts<br>
+• Reviewed expectations for Detailed Component Selection, Trade Studies, and Budgeting<br>
+• Discussed key selection criteria for ultrasonic microphones, the DC motor drive system, enclosure materials, and supporting electronics<br>
+• Discussed using calculations and trade studies to justify component choices rather than selecting parts only by cost<br>
+Next Steps:<br>
+• Research candidate components and specifications<br>
+• Compare options using trade studies<br>
+• Build or update the bill of materials and estimated budget<br>
 10/29/26 Team Meeting and Assignment Work (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Compared candidate ultrasonic microphones based on ultrasonic frequency range, signal type, size, and cost
-• Compared candidate DC motors based on voltage, speed, torque, required reduction, and cost
-• Discussed enclosure and frame options along with methods for reducing background acoustic noise
-• Updated the bill of materials with realistic component candidates and estimated costs
-• Reviewed calculations to ensure selected drive components could meet the mechanical requirements
-• Combined trade studies, component selections, and budget information into Detailed Component Selection, Trade Studies, and Budgeting
-Next Steps:
-• Submit the component selection assignment by November 1
-• Complete the individual peer evaluation for Week 11
-• Order or obtain parts needed for prototyping
-• Plan the next prototype and combined subsystem tests
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Compared candidate ultrasonic microphones based on ultrasonic frequency range, signal type, size, and cost<br>
+• Compared candidate DC motors based on voltage, speed, torque, required reduction, and cost<br>
+• Discussed enclosure and frame options along with methods for reducing background acoustic noise<br>
+• Updated the bill of materials with realistic component candidates and estimated costs<br>
+• Reviewed calculations to ensure selected drive components could meet the mechanical requirements<br>
+• Combined trade studies, component selections, and budget information into Detailed Component Selection, Trade Studies, and Budgeting<br>
+Next Steps:<br>
+• Submit the component selection assignment by November 1<br>
+• Complete the individual peer evaluation for Week 11<br>
+• Order or obtain parts needed for prototyping<br>
+• Plan the next prototype and combined subsystem tests<br>
 Week 12
 11/3/26 Noopy Meeting (30 min)
-Attended: Alex S, Alex O, Omar, Jackson, Stanley
+Attended: Alex S, Alex O, Omar, Jackson, Stanley<br>
 Absent: Conner
-Contents:
-• Reviewed selected components and plans for the next prototype and testing phase
-• Discussed testing multiple subsystems together rather than only individual components
-• Reviewed prototype risks involving tire support, motor torque, slipping, and structural strength
-• Reviewed expectations for Low Fidelity Integrated Prototype and Early Validation
-• Discussed what measurements and observations would be useful during testing
-Next Steps:
-• Finalize parts and materials for the prototype
-• Assemble the mechanical support roller system and motor drive
-• Create a schedule for fabrication and testing
-
+Contents:<br>
+• Reviewed selected components and plans for the next prototype and testing phase<br>
+• Discussed testing multiple subsystems together rather than only individual components<br>
+• Reviewed prototype risks involving tire support, motor torque, slipping, and structural strength<br>
+• Reviewed expectations for Low Fidelity Integrated Prototype and Early Validation<br>
+• Discussed what measurements and observations would be useful during testing<br>
+Next Steps:<br>
+• Finalize parts and materials for the prototype<br>
+• Assemble the mechanical support roller system and motor drive<br>
+• Create a schedule for fabrication and testing<br>
 11/5/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Finalized the parts and materials to be used for the prototype
-• Reviewed the cage, frame, rollers, DC motor, speed controller, power supply, and pulley drive components
-• Checked how the selected components would fit together physically
-• Discussed fabrication needs and what could be 3D printed or assembled from available hardware
-• Identified the main prototype tests as roller support strength and motor drive capability
-Next Steps:
-• Begin prototype fabrication and assembly
-• Prepare wiring for the DC motor and speed controller
-• Schedule lab build sessions for Week 13
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Finalized the parts and materials to be used for the prototype<br>
+• Reviewed the cage, frame, rollers, DC motor, speed controller, power supply, and pulley drive components<br>
+• Checked how the selected components would fit together physically<br>
+• Discussed fabrication needs and what could be 3D printed or assembled from available hardware<br>
+• Identified the main prototype tests as roller support strength and motor drive capability<br>
+Next Steps:<br>
+• Begin prototype fabrication and assembly<br>
+• Prepare wiring for the DC motor and speed controller<br>
+• Schedule lab build sessions for Week 13<br>
 11/8/26 Team Meeting (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Planned the prototyping schedule for the following week
-• Divided the build into frame and cage work, rollers and mounts, motor drive work, and testing
-• Discussed the test procedure for loading a tire onto the prototype and running the motor at multiple speeds and directions
-• Reviewed safety considerations before testing a rotating tire
-Next Steps:
-• Assemble the prototype during Week 13 lab days
-• Test roller brackets for side loading
-• Test the motor pulley system under tire load
-• Document failures and needed redesigns for the assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Planned the prototyping schedule for the following week<br>
+• Divided the build into frame and cage work, rollers and mounts, motor drive work, and testing<br>
+• Discussed the test procedure for loading a tire onto the prototype and running the motor at multiple speeds and directions<br>
+• Reviewed safety considerations before testing a rotating tire<br>
+Next Steps:<br>
+• Assemble the prototype during Week 13 lab days<br>
+• Test roller brackets for side loading<br>
+• Test the motor pulley system under tire load<br>
+• Document failures and needed redesigns for the assignment<br>
 Week 13
 11/10/26 No Noopy Meeting
-
 11/12/26 Team Meeting and Prototype Assembly (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Began assembling the physical prototype for Low Fidelity Integrated Prototype and Early Validation
-• Worked on the frame, cage, and roller mounting system
-• Installed and fit the DC motor and pulley drive components
-• Checked alignment and clearances with the tire
-• Identified minor fitment and mounting issues to correct during the next lab session
-Next Steps:
-• Continue prototype assembly
-• Finish motor wiring and drive alignment
-• Prepare the prototype for loaded tire testing
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Began assembling the physical prototype for Low Fidelity Integrated Prototype and Early Validation<br>
+• Worked on the frame, cage, and roller mounting system<br>
+• Installed and fit the DC motor and pulley drive components<br>
+• Checked alignment and clearances with the tire<br>
+• Identified minor fitment and mounting issues to correct during the next lab session<br>
+Next Steps:<br>
+• Continue prototype assembly<br>
+• Finish motor wiring and drive alignment<br>
+• Prepare the prototype for loaded tire testing<br>
 11/14/26 Team Meeting and Lab Day (5 hr)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Continued prototype assembly and mechanical adjustments
-• Completed additional roller mount work and motor drive installation
-• Wired the DC motor, speed controller, and power supply
-• Performed initial low speed checks before full tire testing
-• Adjusted the setup based on fitment, alignment, and slipping observations
-• Had an informal customer check in during the lab session about prototype progress
-• Discussion was general and did not introduce new requirements or design changes
-Next Steps:
-• Perform loaded tire testing
-• Run the motor at different speeds and directions
-• Record structural deformation, slipping, and motor limitations
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Continued prototype assembly and mechanical adjustments<br>
+• Completed additional roller mount work and motor drive installation<br>
+• Wired the DC motor, speed controller, and power supply<br>
+• Performed initial low speed checks before full tire testing<br>
+• Adjusted the setup based on fitment, alignment, and slipping observations<br>
+• Had an informal customer check in during the lab session about prototype progress<br>
+• Discussion was general and did not introduce new requirements or design changes<br>
+Next Steps:<br>
+• Perform loaded tire testing<br>
+• Run the motor at different speeds and directions<br>
+• Record structural deformation, slipping, and motor limitations<br>
 11/15/26 Team Meeting, Lab Day, and Assignment Work (5 hr)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Tested prototype strength by rolling and loading a tire onto the roller system
-• Ran the DC motor at multiple speeds and directions with the tire in place
-• Observed deformation in the roller brackets from side impacts and loading
-• Observed slipping in the motor pulley system and insufficient drive performance under load
-• Documented prototype results, photos, and failure observations for Low Fidelity Integrated Prototype and Early Validation
-• Discussed redesign needs including stronger mounts, a better drive pulley system, and a more capable motor
-• Had an informal customer check in during the lab session about how testing was progressing
-• Discussion was general and did not introduce new requirements or design changes
-Next Steps:
-• Submit the prototype and validation assignment by November 15
-• Complete the individual peer evaluation for Weeks 12 and 13
-• Bring prototype results into the next customer feedback discussion
-• Reconsider the tire support and rotation method based on testing results
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Tested prototype strength by rolling and loading a tire onto the roller system<br>
+• Ran the DC motor at multiple speeds and directions with the tire in place<br>
+• Observed deformation in the roller brackets from side impacts and loading<br>
+• Observed slipping in the motor pulley system and insufficient drive performance under load<br>
+• Documented prototype results, photos, and failure observations for Low Fidelity Integrated Prototype and Early Validation<br>
+• Discussed redesign needs including stronger mounts, a better drive pulley system, and a more capable motor<br>
+• Had an informal customer check in during the lab session about how testing was progressing<br>
+• Discussion was general and did not introduce new requirements or design changes<br>
+Next Steps:<br>
+• Submit the prototype and validation assignment by November 15<br>
+• Complete the individual peer evaluation for Weeks 12 and 13<br>
+• Bring prototype results into the next customer feedback discussion<br>
+• Reconsider the tire support and rotation method based on testing results<br>
 Week 14
 11/16/26 Team Meeting and Discussion with Engineers (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Met with or discussed the design with Discount Tire engineers Frank Nutt and Brandon Messer
-• Presented CAD sketches, presentation material, prototype pictures, motor wiring information, and calculations for torque and acoustic frequencies
-• Gathered feedback for Customer Feedback and Requirement Validation
-• Received feedback that thermal detection was no longer necessary for the system
-• Received feedback to enclose the tire and microphones with sound deadening material
-• Discussed limiting tire side to side motion with a center mounted spindle
-• Discussed reducing the complexity of the roller system
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Met with or discussed the design with Discount Tire engineers Frank Nutt and Brandon Messer<br>
+• Presented CAD sketches, presentation material, prototype pictures, motor wiring information, and calculations for torque and acoustic frequencies<br>
+• Gathered feedback for Customer Feedback and Requirement Validation<br>
+• Received feedback that thermal detection was no longer necessary for the system<br>
+• Received feedback to enclose the tire and microphones with sound deadening material<br>
+• Discussed limiting tire side to side motion with a center mounted spindle<br>
+• Discussed reducing the complexity of the roller system<br>
 Decisions and Changes:
-• Move forward with acoustic ultrasonic detection as the primary sensing method
-• Remove thermal detection from the design
-• Investigate a center mounted spindle in place of the previous bottom roller driven concept
-• Add an acoustic enclosure around the tire and microphones
-Next Steps:
-• Update CAD and system architecture to reflect customer feedback
-• Update the Design FMEA
-• Determine how the spindle and motor drive system will be integrated
-
+• Move forward with acoustic ultrasonic detection as the primary sensing method<br>
+• Remove thermal detection from the design<br>
+• Investigate a center mounted spindle in place of the previous bottom roller driven concept<br>
+• Add an acoustic enclosure around the tire and microphones<br>
+Next Steps:<br>
+• Update CAD and system architecture to reflect customer feedback<br>
+• Update the Design FMEA<br>
+• Determine how the spindle and motor drive system will be integrated<br>
 11/17/26 Noopy Meeting (30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Reviewed customer and engineer feedback and the proposed design changes
-• Discussed removal of thermal detection from the system
-• Discussed using a center mounted spindle to improve tire stability and eliminate roller slipping
-• Discussed using an acoustic enclosure and moving the motor outside the enclosed sensing area to reduce noise interference
-• Reviewed how these changes would affect CAD, the FMEA, component selection, and Customer Feedback and Requirement Validation
-Next Steps:
-• Incorporate the center mounted spindle into the design
-• Update the acoustic enclosure concept and motor location
-• Revise FMEA and CAD
-• Complete the Week 14 assignment
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Reviewed customer and engineer feedback and the proposed design changes<br>
+• Discussed removal of thermal detection from the system<br>
+• Discussed using a center mounted spindle to improve tire stability and eliminate roller slipping<br>
+• Discussed using an acoustic enclosure and moving the motor outside the enclosed sensing area to reduce noise interference<br>
+• Reviewed how these changes would affect CAD, the FMEA, component selection, and Customer Feedback and Requirement Validation<br>
+Next Steps:<br>
+• Incorporate the center mounted spindle into the design<br>
+• Update the acoustic enclosure concept and motor location<br>
+• Revise FMEA and CAD<br>
+• Complete the Week 14 assignment<br>
 11/22/26 Team Meeting and Assignment Work (1 hr 30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Finalized the design changes resulting from customer feedback
-• Updated the design to use a center mounted spindle for tire rotation and stability
-• Updated the acoustic enclosure concept to isolate the ultrasonic microphones from shop noise
-• Moved the DC motor outside the acoustic enclosure in the design to reduce interference with the microphones
-• Updated the CAD assembly, component block diagram, functional block diagram, and FMEA to match the revised concept
-• Reviewed customer feedback and supporting rationale for each design change
-• Completed Customer Feedback and Requirement Validation
-Next Steps:
-• Submit the customer feedback assignment by November 22
-• Prepare the final design story and evidence for the Preliminary Design Review presentation
-• Update the final bill of materials, calculations, CAD, testing results, and next semester plan
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Finalized the design changes resulting from customer feedback<br>
+• Updated the design to use a center mounted spindle for tire rotation and stability<br>
+• Updated the acoustic enclosure concept to isolate the ultrasonic microphones from shop noise<br>
+• Moved the DC motor outside the acoustic enclosure in the design to reduce interference with the microphones<br>
+• Updated the CAD assembly, component block diagram, functional block diagram, and FMEA to match the revised concept<br>
+• Reviewed customer feedback and supporting rationale for each design change<br>
+• Completed Customer Feedback and Requirement Validation<br>
+Next Steps:<br>
+• Submit the customer feedback assignment by November 22<br>
+• Prepare the final design story and evidence for the Preliminary Design Review presentation<br>
+• Update the final bill of materials, calculations, CAD, testing results, and next semester plan<br>
 Week 15
 No Meetings
-Contents:
-• No team meetings, Noopy meetings, or informal meetings were held during this week
-• Team members continued independent work on final design documentation and presentation preparation
-Next Steps:
-• Prepare for the final Preliminary Design Review presentation during Week 16
-
+Contents:<br>
+• No team meetings, Noopy meetings, or informal meetings were held during this week<br>
+• Team members continued independent work on final design documentation and presentation preparation<br>
+Next Steps:<br>
+• Prepare for the final Preliminary Design Review presentation during Week 16<br>
 Week 16
 12/1/26 Noopy Meeting (30 min)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Reviewed progress toward the final Preliminary Design Review presentation
-• Discussed whether the presentation clearly showed the problem, requirements, proof of concept, design changes, component selection, and next semester plan
-• Reviewed remaining presentation items and areas needing clarification or cleanup
-• Discussed keeping the final presentation concise while showing enough engineering justification
-Next Steps:
-• Finish remaining slides and visuals
-• Verify consistency between CAD, block diagrams, bill of materials, FMEA, and design changes
-• Prepare speaker assignments and practice presentation flow
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Reviewed progress toward the final Preliminary Design Review presentation<br>
+• Discussed whether the presentation clearly showed the problem, requirements, proof of concept, design changes, component selection, and next semester plan<br>
+• Reviewed remaining presentation items and areas needing clarification or cleanup<br>
+• Discussed keeping the final presentation concise while showing enough engineering justification<br>
+Next Steps:<br>
+• Finish remaining slides and visuals<br>
+• Verify consistency between CAD, block diagrams, bill of materials, FMEA, and design changes<br>
+• Prepare speaker assignments and practice presentation flow<br>
 12/3/26 Team Meeting and Presentation Work (2 hr)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Began assembling and finalizing the Preliminary Design Review presentation
-• Combined updated requirements, system diagrams, CAD, engineering calculations, proof of concept testing, trade studies, bill of materials, fabrication plans, customer feedback, FMEA, and next semester planning into one presentation
-• Reviewed slide order and divided presentation sections among team members
-• Revised figures and text for clarity and consistency
-Next Steps:
-• Finish remaining slides
-• Write and review speaker notes
-• Perform a final presentation review
-• Record the presentation on Zoom
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Began assembling and finalizing the Preliminary Design Review presentation<br>
+• Combined updated requirements, system diagrams, CAD, engineering calculations, proof of concept testing, trade studies, bill of materials, fabrication plans, customer feedback, FMEA, and next semester planning into one presentation<br>
+• Reviewed slide order and divided presentation sections among team members<br>
+• Revised figures and text for clarity and consistency<br>
+Next Steps:<br>
+• Finish remaining slides<br>
+• Write and review speaker notes<br>
+• Perform a final presentation review<br>
+• Record the presentation on Zoom<br>
 12/6/26 Team Meeting, Final Presentation, and Recording (2 hr)
-Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley
-Contents:
-• Completed final edits to the Preliminary Design Review presentation
-• Reviewed the full presentation for technical consistency and timing
-• Finalized speaker order and talking points
-• Recorded the presentation on Zoom
-• Completed final checks on the presentation and supporting material
-• Finalized and recorded the presentation that night
-Next Steps:
-• Submit the final Preliminary Design Review presentation and recording
-• Complete the final peer evaluation
-• Prepare for next semester fabrication, programming, system integration, and experimental validation
-
+Attended: Conner, Alex S, Alex O, Omar, Jackson, Stanley<br>
+Contents:<br>
+• Completed final edits to the Preliminary Design Review presentation<br>
+• Reviewed the full presentation for technical consistency and timing<br>
+• Finalized speaker order and talking points<br>
+• Recorded the presentation on Zoom<br>
+• Completed final checks on the presentation and supporting material<br>
+• Finalized and recorded the presentation that night<br>
+Next Steps:<br>
+• Submit the final Preliminary Design Review presentation and recording<br>
+• Complete the final peer evaluation<br>
+• Prepare for next semester fabrication, programming, system integration, and experimental validation<br>
 Running Action Items
 <table>
 <tr><th>Date</th><th>Task Description</th><th>Estimated Hours</th><th>Due Date</th><th>Status</th></tr>
@@ -417,9 +388,8 @@ Running Action Items
 <tr><td>11/22</td><td>Update design, CAD, and FMEA based on feedback</td><td>4</td><td>November 22</td><td>Completed</td></tr>
 <tr><td>12/3</td><td>Assemble and revise final presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
 <tr><td>12/6</td><td>Record and finalize the Preliminary Design Review presentation</td><td>2</td><td>December 6</td><td>Completed</td></tr>
-<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>6</td><td>Spring semester</td><td>Completed</td></tr>
+<tr><td>12/6</td><td>Prepare for next semester fabrication, programming, integration, and validation</td><td>6</td><td>Spring semester</td><td>Not Started</td></tr>
 </table>
-
 Weekly Work Log Summary
 <table>
 <tr><th>Week</th><th>Main Work Completed</th><th>Individual Hours</th></tr>
